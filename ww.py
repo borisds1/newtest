@@ -1,1 +1,2 @@
-print("rtrtrt")
+a = 5
+print(a)
